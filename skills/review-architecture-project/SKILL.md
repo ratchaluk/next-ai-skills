@@ -9,4 +9,4 @@ description: review overall architecture of a project and tect stack when user a
 - ให้รีวิวโครงสร้างของโปรเจกต์
 ## รูปแบบ Output
 
-- ให้ตอบกลับในรูปแบบตาราง เช่น ชื่อ Library, Version เป็นต้น
+- ให้ตอบกลับในรูปแบบตาราง เช่น ชื่อ Library, Version , JOB เป็นต้น
